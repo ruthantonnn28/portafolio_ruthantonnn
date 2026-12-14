@@ -21,7 +21,18 @@ Angular 20, TypeScript, Angular Material, RxJS, Java 17, Spring Boot, Maven, Pos
 - Integración de servicios y configuración de la URL del backend.
 - Modelamiento de entidades de propiedades, puntos de riesgo y modelos 3D.
 - Operaciones CRUD de puntos de riesgo y consultas por ID de conversaciones y favoritos.
-- Colaboración en ajustes de roles, seguridad, CORS y configuración de despliegue.
+- Colaboración en ajustes de roles, seguridad y CORS.
+- Responsable del despliegue inicial de SmartRent en Render.
+- Posterior traslado del despliegue a Google Cloud Platform (GCP) realizado en equipo.
+
+## Cloud y despliegue
+
+| Etapa | Plataforma | Participación |
+| --- | --- | --- |
+| Despliegue inicial | Render | Responsable del despliegue de la aplicación |
+| Transición posterior | Google Cloud Platform | Cambio de plataforma realizado en equipo |
+
+La responsabilidad del despliegue inicial y la transición posterior han sido confirmadas por la autora del portafolio. Los commits respaldan los ajustes de configuración para Render; no se ha verificado una URL activa ni el servicio específico de GCP.
 
 ## Evidencias
 
