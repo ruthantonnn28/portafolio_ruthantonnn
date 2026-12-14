@@ -18,6 +18,10 @@ Estudiante universitaria interesada en desarrollo Full Stack y en oportunidades 
 - Colaboración mediante Git, ramas y pull requests.
 - Documentación y diseño conceptual de soluciones.
 
+## Cloud y despliegue
+
+En SmartRent fui responsable del despliegue inicial de la aplicación en Render. Posteriormente, el equipo trasladó el despliegue a Google Cloud Platform (GCP).
+
 ## Acerca de las evidencias
 
 Cada proyecto distingue el trabajo del equipo de mi participación individual. No se ha duplicado el código de terceros. Los enlaces a pull requests permiten revisar aportes en los repositorios originales.
