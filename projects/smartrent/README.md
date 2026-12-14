@@ -34,6 +34,10 @@ Angular 20, TypeScript, Angular Material, RxJS, Java 17, Spring Boot, Maven, Pos
 
 La responsabilidad del despliegue inicial y la transición posterior han sido confirmadas por la autora del portafolio. Los commits respaldan los ajustes de configuración para Render; no se ha verificado una URL activa ni el servicio específico de GCP.
 
+### Configuración de base de datos
+
+Durante el despliegue utilicé pgAdmin para conectarme a PostgreSQL. El backend incluye la dependencia `com.google.cloud.sql:postgres-socket-factory`, compatible con Cloud SQL para PostgreSQL. El uso efectivo de ese servicio específico no está confirmado.
+
 ## Evidencias
 
 | Aporte | Pull request |
